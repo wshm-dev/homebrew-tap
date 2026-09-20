@@ -1,28 +1,28 @@
 class Wshm < Formula
   desc "AI-powered GitHub agent — triage, PR analysis, merge queue"
   homepage "https://wshm.dev"
-  version "0.31.7"
-  license "SSPL-1.0"
+  version "0.31.8"
+  license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/wshm-dev/wshm/releases/download/v0.31.7/wshm-aarch64-apple-darwin.tar.gz"
-      sha256 "3f621b957a24a73ae45ef68e3cef98cb9cc06f538e0e4b92ff47c637b3c99a1d"
+      url "https://github.com/wshm-dev/wshm/releases/download/v0.31.8/wshm-aarch64-apple-darwin.tar.gz"
+      sha256 "3a3e763a92fb820cbc8711cb1e6acfffd132c1b363b5612104e6e13582c0cfa0"
     end
     on_intel do
-      url "https://github.com/wshm-dev/wshm/releases/download/v0.31.7/wshm-x86_64-apple-darwin.tar.gz"
-      sha256 "076aaad71d38fd8ab953a220934c74b27b0578cebed59b2efe49b66edf614afa"
+      url "https://github.com/wshm-dev/wshm/releases/download/v0.31.8/wshm-x86_64-apple-darwin.tar.gz"
+      sha256 "2b023acb73683a5566a652f8f01920b1516bef4f0b3b5527550dcee939cd3cdf"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/wshm-dev/wshm/releases/download/v0.31.7/wshm-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "79c9e172f3a02935365d300f3c0a9d3b778a5c9eed5806b98186fc394f7fd463"
+      url "https://github.com/wshm-dev/wshm/releases/download/v0.31.8/wshm-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "578ed18a47b3269da3543dad8a27b4a73bbfe76103d11c6b471bdb31ffc13453"
     end
     on_arm do
-      url "https://github.com/wshm-dev/wshm/releases/download/v0.31.7/wshm-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ef00f8eb04a41cc2a2468afd28a95152947c48cd55d4636af0ee881f076a9dfa"
+      url "https://github.com/wshm-dev/wshm/releases/download/v0.31.8/wshm-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7473b7f8146ec225866ca51dcf680a1d9da350a88ab79806e2b58cb863ce7d2e"
     end
   end
 
